@@ -1,0 +1,1 @@
+Simple Flask Application with "Success" message to be deplyed in aws.
